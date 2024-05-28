@@ -3,38 +3,29 @@ An app for purchasing phones that allows you to view and search products, manage
 
 <table>
   <tr>
-    <td><img src="https://github.com/doxuantrang2602/PhoneSaleApp/assets/110480975/e47ae998-c9f0-4eca-ae70-068100518126" alt="1" width="270" style="border: 1px solid black;"/></td>
-    <td><img src="https://github.com/doxuantrang2602/PhoneSaleApp/assets/110480975/b3d17bf6-686e-4a42-b91e-c9886ff61417" alt="2" width="270" style="border: 1px solid black;"/></td>
-    <td><img src="https://github.com/doxuantrang2602/PhoneSaleApp/assets/110480975/4cab2009-ddb5-4232-88ca-8b5af64a4270" alt="3" width="270" style="border: 1px solid black;"/></td>
+    <td><img src="https://github.com/TeamworkProjectsUTC/PhoneSaleApp/assets/110480975/b3785194-fec9-4c11-8e4e-598da0ecf092" alt="1" width="270" style="border: 1px solid black;"/></td>
+    <td><img src="https://github.com/TeamworkProjectsUTC/PhoneSaleApp/assets/110480975/d3cb34f2-fc7e-42c8-b2d3-a01d7751f698" alt="2" width="270" style="border: 1px solid black;"/></td>
+    <td><img src="https://github.com/TeamworkProjectsUTC/PhoneSaleApp/assets/110480975/7eee4976-98aa-4e72-a7af-9fb0a67d222a" alt="3" width="270" style="border: 1px solid black;"/></td>
   </tr>
   <tr>
-    <td><img src="https://github.com/doxuantrang2602/PhoneSaleApp/assets/110480975/3e17f7c9-c07d-4cd4-9c56-43489bebcfaf" alt="4" width="270" style="border: 1px solid black;"/></td>
-    <td><img src="https://github.com/doxuantrang2602/PhoneSaleApp/assets/110480975/75645d03-e535-4fb5-8951-19ae45df1517" alt="6" width="270" style="border: 1px solid black;"/></td>
-    <td><img src="https://github.com/doxuantrang2602/PhoneSaleApp/assets/110480975/accfdca5-f89c-4d24-9eb4-9a1537b5dc85" alt="8" width="270" style="border: 1px solid black;"/></td>
+    <td><img src="https://github.com/TeamworkProjectsUTC/PhoneSaleApp/assets/110480975/0ca9aa98-4baa-47e3-b4c8-d5f0f0c818d4" alt="4" width="270" style="border: 1px solid black;"/></td>
+    <td><img src="https://github.com/TeamworkProjectsUTC/PhoneSaleApp/assets/110480975/f2734eb9-7f93-4019-a9e5-c29beae02457" alt="6" width="270" style="border: 1px solid black;"/></td>
+    <td><img src="https://github.com/TeamworkProjectsUTC/PhoneSaleApp/assets/110480975/87e0aa76-ed0e-44b1-b182-fa505eaafe7a" alt="8" width="270" style="border: 1px solid black;"/></td>
+    
   </tr>
   <tr>
-    <td><img src="https://github.com/doxuantrang2602/PhoneSaleApp/assets/110480975/f44775ac-bc73-4fb5-8081-4caa7a5a0c2a" alt="9" width="270" style="border: 1px solid black;"/></td>
-    <td><img src="https://github.com/doxuantrang2602/PhoneSaleApp/assets/110480975/10a05d21-023b-426d-a030-e0e3fdcb75ce" alt="10" width="270" style="border: 1px solid black;"/></td>
-    <td><img src="https://github.com/doxuantrang2602/PhoneSaleApp/assets/110480975/cdb37bea-7900-4033-b8f7-6aa542fb3bb4" alt="11" width="270" style="border: 1px solid black;"/></td>
+    <td><img src="https://github.com/TeamworkProjectsUTC/PhoneSaleApp/assets/110480975/08431701-5042-4223-bdaf-5f7d2c0969e8" alt="9" width="270" style="border: 1px solid black;"/></td>
+    <td><img src="https://github.com/TeamworkProjectsUTC/PhoneSaleApp/assets/110480975/74d0cb1e-d42e-470b-8ddd-5388e1d91b7f" alt="10" width="270" style="border: 1px solid black;"/></td>
+    <td><img src="https://github.com/TeamworkProjectsUTC/PhoneSaleApp/assets/110480975/ca67459f-0ba0-46e6-b781-e3d48afc0272" alt="11" width="270" style="border: 1px solid black;"/></td>
   </tr>
   <tr>
-    <td><img src="https://github.com/doxuantrang2602/PhoneSaleApp/assets/110480975/7527a2f0-1219-415e-a3d7-c71b8e0686e6" alt="12" width="270" style="border: 1px solid black;"/></td>
-    <td><img src="https://github.com/doxuantrang2602/PhoneSaleApp/assets/110480975/1940451c-0ab9-4868-9ee3-97ccc922e6ba" alt="13" width="270" style="border: 1px solid black;"/></td>
-    <td><img src="https://github.com/doxuantrang2602/PhoneSaleApp/assets/110480975/23077abf-a72c-4add-bc65-5a7dd0cbec15" alt="14" width="270" style="border: 1px solid black;"/></td>
+    <td><img src="https://github.com/TeamworkProjectsUTC/PhoneSaleApp/assets/110480975/6efbacea-a5cc-4bb2-81b3-e722e1c40c2f" alt="12" width="270" style="border: 1px solid black;"/></td>
+    <td><img src="https://github.com/TeamworkProjectsUTC/PhoneSaleApp/assets/110480975/9e97272c-2b54-4d03-8af0-a5870b0bcd20" alt="13" width="270" style="border: 1px solid black;"/></td>
+    <td><img src="https://github.com/TeamworkProjectsUTC/PhoneSaleApp/assets/110480975/22aca902-4102-404d-8950-c3eff7d54fee" alt="14" width="270" style="border: 1px solid black;"/></td>
   </tr>
   <tr>
-    <td><img src="https://github.com/doxuantrang2602/PhoneSaleApp/assets/110480975/13836d18-e9ca-489b-824e-8894f8e5976c" alt="15" width="270" style="border: 1px solid black;"/></td>
-    <td><img src="https://github.com/doxuantrang2602/PhoneSaleApp/assets/110480975/124ec45a-2887-43de-ac86-fdcd15b897cb" alt="16" width="270" style="border: 1px solid black;"/></td>
-    <td><img src="https://github.com/doxuantrang2602/PhoneSaleApp/assets/110480975/fbd20b05-6ff8-4648-8f84-585e408014da" alt="17" width="270" style="border: 1px solid black;"/></td>
+    <td><img src="https://github.com/TeamworkProjectsUTC/PhoneSaleApp/assets/110480975/ea41aa41-8078-46a0-b588-47e681cf444a" alt="15" width="270" style="border: 1px solid black;"/></td>
+    <td><img src="https://github.com/TeamworkProjectsUTC/PhoneSaleApp/assets/110480975/8462e98a-2af8-42c7-a7b3-2ddbe653f8ae" alt="16" width="270" style="border: 1px solid black;"/></td>
+    <td><img src="https://github.com/TeamworkProjectsUTC/PhoneSaleApp/assets/110480975/e16468c3-285b-4746-b6bc-f36088740d0e" alt="17" width="270" style="border: 1px solid black;"/></td>
   </tr>
 </table>
-
-
-
-
-
-
-
-
-
-
